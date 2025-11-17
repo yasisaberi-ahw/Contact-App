@@ -1,0 +1,44 @@
+.item-box {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px;
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+  align-items: center;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.item-box:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.12);
+}
+
+.item-info h4 {
+  margin: 0;
+  color: #333;
+}
+
+.muted {
+  margin: 0;
+  font-size: 13px;
+  color: #777;
+}
+
+.item-actions button {
+  margin-left: 6px;
+  padding: 6px 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.edit-btn {
+  background: #fd9644;
+  color: #fff;
+}
+
+.delete-btn {
+  background: #d63031;
+  color: #fff;
+}
